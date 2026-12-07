@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estimate your car · CarWorth PK</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head><body>
+<div id="site-header"></div>
+<section class="page-head"><h1>Run a used car value lookup</h1><p>Enter your car’s details to get an estimated cash price.</p></section>
+<main>
+  <section class="calc-wrap">
+    <div class="calc">
+      <form id="car-form" novalidate>
+        <div class="grid">
+          <div><label for="model">Car model</label><select id="model" required></select></div>
+          <div><label for="fuel">Fuel</label><select id="fuel" required></select></div>
+          <div><label for="year">Model year</label><input id="year" type="number" inputmode="numeric" required><small id="year-hint"></small></div>
+          <div><label for="km">Mileage (km)</label><input id="km" type="number" inputmode="numeric" required><small id="km-hint"></small></div>
+        </div>
+        <button type="submit" id="go" class="btn btn-wide">Estimate price</button>
+      </form>
+      <div class="panel">
+        <div id="placeholder" class="placeholder"><span>Rs</span><p>Your estimate will appear here.</p></div>
+        <div id="result" aria-live="polite" hidden></div>
+      </div>
+    </div>
+    <p class="note">Based on cash ads for 2005–2018 cars. Typical error on unseen cars: about <b id="stat-mae">1.2 lakh</b>. <a href="/about">Learn more</a></p>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="/static/site.js"></script><script src="/static/app.js"></script>
+</body></html>

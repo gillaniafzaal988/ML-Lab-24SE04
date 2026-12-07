@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarWorth PK · Used Car Value Calculator</title>
+  <meta name="description" content="Estimate the cash price of popular used cars in Pakistan in seconds.">
+  <link rel="stylesheet" href="/static/styles.css">
+</head><body>
+<div id="site-header"></div>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Used Car Value Calculator</h1>
+    <p class="lead">What is your car worth today?</p>
+    <p>Get a quick price estimate for popular used cars in Pakistan, based on thousands of real OLX listings. It takes about ten seconds.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/estimate">Estimate my car</a>
+      <a class="btn btn-ghost" href="/cars">Browse popular cars</a>
+    </div>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+    <div class="tag">Honda Civic · 2016<strong>Rs 20.0 lakh</strong></div>
+    <div class="car-drive">
+      <svg class="car" viewBox="0 0 520 230" xmlns="http://www.w3.org/2000/svg">
+        <path d="M28 160 C28 138 52 130 82 126 L142 86 C154 77 168 73 184 73 L322 73 C342 73 358 80 372 94 L404 126 C444 130 484 136 492 160 L492 178 L28 178 Z" fill="#f4f6f8" stroke="#c9d1d9" stroke-width="2"/>
+        <path d="M146 122 L180 85 L248 85 L248 122 Z" fill="#33566b"/>
+        <path d="M258 85 L322 85 C334 85 343 91 351 101 L374 122 L258 122 Z" fill="#33566b"/>
+        <path d="M146 122 L180 85 L200 85 L170 122 Z" fill="#fff" opacity=".25"/>
+        <rect x="251" y="88" width="4" height="60" rx="2" fill="#c9d1d9"/>
+        <rect x="462" y="142" width="26" height="9" rx="4" fill="#ffd36b"/>
+        <rect x="32" y="146" width="18" height="9" rx="4" fill="#e5484d"/>
+        <rect x="120" y="150" width="30" height="5" rx="2.5" fill="#c9d1d9"/>
+        <rect x="318" y="150" width="30" height="5" rx="2.5" fill="#c9d1d9"/>
+        <g class="wheel-set">
+          <circle cx="122" cy="176" r="42" fill="#17202a"/><circle cx="398" cy="176" r="42" fill="#17202a"/>
+          <g class="wheel"><circle cx="122" cy="176" r="32" fill="#2b3642"/><circle cx="122" cy="176" r="19" fill="#cfd6dd"/>
+            <path d="M122 160v32M106 176h32M110.7 164.7l22.6 22.6M133.3 164.7l-22.6 22.6" stroke="#7a8794" stroke-width="3"/><circle cx="122" cy="176" r="5" fill="#4a5662"/></g>
+          <g class="wheel"><circle cx="398" cy="176" r="32" fill="#2b3642"/><circle cx="398" cy="176" r="19" fill="#cfd6dd"/>
+            <path d="M398 160v32M382 176h32M386.7 164.7l22.6 22.6M409.3 164.7l-22.6 22.6" stroke="#7a8794" stroke-width="3"/><circle cx="398" cy="176" r="5" fill="#4a5662"/></g>
+        </g>
+      </svg>
+    </div>
+    <div class="road"></div>
+  </div>
+</section>
+
+<main>
+  <section class="section">
+    <h2 class="reveal">Why use CarWorth PK?</h2>
+    <div class="cards three">
+      <article class="card reveal"><h3>Built on real listings</h3><p>The model learned from thousands of OLX Pakistan ads for six of the most popular cars.</p></article>
+      <article class="card reveal"><h3>Instant, in rupees</h3><p>Choose a car, add the year and mileage, and see a price and a likely range straight away.</p></article>
+      <article class="card reveal"><h3>Honest about limits</h3><p>If a car is unusual or the data is thin, you see a clear caution instead of a falsely exact number.</p></article>
+    </div>
+  </section>
+
+  <section class="stats reveal">
+    <div><strong>3,828</strong><span>listings used</span></div>
+    <div><strong>6</strong><span>popular models</span></div>
+    <div><strong id="stat-r2">0.90</strong><span>R² on unseen cars</span></div>
+    <div><strong id="stat-mae">1.2 lakh</strong><span>typical error</span></div>
+  </section>
+
+  <section class="cta reveal">
+    <h2>Ready to find out?</h2>
+    <p>Pick your car and get an estimate in seconds.</p>
+    <a class="btn" href="/estimate">Estimate my car</a>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="/static/site.js"></script><script src="/static/app.js"></script>
+</body></html>

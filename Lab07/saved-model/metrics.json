@@ -1,0 +1,6 @@
+{
+  "test_rows": 766,
+  "test_mae_lakh": 1.243,
+  "test_rmse_lakh": 1.831,
+  "test_r2": 0.897
+}

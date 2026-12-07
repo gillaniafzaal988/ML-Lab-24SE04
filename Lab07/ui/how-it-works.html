@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works · CarWorth PK</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head><body>
+<div id="site-header"></div>
+<section class="page-head"><h1>How it works</h1><p>From a saved model to a price on your screen.</p></section>
+<main class="section">
+  <ol class="steps">
+    <li class="reveal"><h3>You enter the details</h3><p>The form only offers choices the model was trained on, with clear units.</p></li>
+    <li class="reveal"><h3>The API checks them</h3><p>FastAPI validates the request, so wrong years, mileage or fuel types get a helpful message.</p></li>
+    <li class="reveal"><h3>The saved model answers</h3><p>A linear regression pipeline, loaded once from a joblib file, calculates the price.</p></li>
+  </ol>
+  <h2 class="reveal">The three API routes</h2>
+  <div class="table-wrap reveal"><table>
+    <tr><th>Method</th><th>Route</th><th>Job</th></tr>
+    <tr><td>GET</td><td><code>/options</code></td><td>Valid choices for the form</td></tr>
+    <tr><td>GET</td><td><code>/health</code></td><td>Is the service and model ready?</td></tr>
+    <tr><td>POST</td><td><code>/predict</code></td><td>Send car details, receive an estimate</td></tr>
+  </table></div>
+  <p class="note">Try them live in the <a href="/docs">interactive API docs</a>.</p>
+</main>
+<div id="site-footer"></div>
+<script src="/static/site.js"></script>
+</body></html>
