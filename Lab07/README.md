@@ -10,7 +10,7 @@ app_port: 7860
 Lab 06 multiple linear regression model → saved with joblib → FastAPI → HTML/CSS/JS form → deployed.
 
 **Student:** Afzal Ali Ahmed · 2024-SE-04
-**Live URL:** `PASTE-YOUR-RENDER-URL-HERE`
+**Live URL:** https://car-price-estimator-three.vercel.app/
 **API docs:** `<live URL>/docs`
 
 ## Structure
