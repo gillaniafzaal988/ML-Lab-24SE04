@@ -37,7 +37,7 @@ pip install -r requirements.txt
 python train_and_save.py
 uvicorn api.main:app --reload
 ```
-Open http://127.0.0.1:8000 (form) and http://127.0.0.1:8000/docs (API docs).
+Then open `127.0.0.1:8000` in your browser (website) and `127.0.0.1:8000/docs` (API docs). These addresses only work on your own computer while the local server is running.
 Tests: `pytest`
 
 ## Model
