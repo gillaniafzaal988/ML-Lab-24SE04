@@ -1,3 +1,10 @@
+---
+title: Car Price Estimator
+emoji: 🚗
+sdk: docker
+app_port: 7860
+---
+
 # Lab 07 – Used Car Price Estimator (Pakistan)
 
 Lab 06 multiple linear regression model → saved with joblib → FastAPI → HTML/CSS/JS form → deployed.
